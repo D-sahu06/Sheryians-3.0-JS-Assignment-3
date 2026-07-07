@@ -1,0 +1,568 @@
+:root{
+    --pri: #FDFAF6;
+    --sec: #381c0a;
+    --tri1: #FEBA17;
+    --tri2: 0000;
+    --red: red;
+    --green: rgb(9, 138, 89);
+    --blue: rgb(0, 191, 255);
+    --black: black;
+}
+
+@font-face {
+    font-family: light;
+    font-weight: 200;
+    src: url(./AeonikTRIAL-Light.otf);
+}
+
+@font-face {
+    font-family: regular;
+    font-weight: 500;
+    src: url(./AeonikTRIAL-Regular.otf);
+}
+
+@font-face {
+    font-family: bold;
+    font-weight: 700;
+    src: url(./AeonikTRIAL-Bold.otf);
+}
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: aeonik;
+    color: var(--pri);
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+#main{
+    height: 130%;
+    width: 100%;
+    background-color: var(--sec);
+    padding-top: 60px;
+}
+
+section.allElems{
+    height: 100%;
+    width: 100%;
+    padding: 40px;
+    /* padding-top: 80px; */
+    /* display: flex;
+    overflow: auto;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 40px; */
+    /* overflow: auto; */
+    position: absolute;
+}
+
+section.allElems header{
+    height: 380px;
+    width: 100%;
+    /* background-color: var(--tri2); */
+    /* background: url("https://images.unsplash.com/photo-1428908728789-d2de25dbd4e2?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8c2t5JTIwYmFja2dyb3VuZHxlbnwwfDB8MHx8fDA%3D"); */
+    background-position: center;
+    background: url("https://images.unsplash.com/photo-1681241467028-36bdf921be3a?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDEwfHx8ZW58MHx8fHx8");
+    background-size: cover;
+    margin-bottom: 50px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px;
+}
+
+header .header1 h1{
+    font-size: 75px;
+    font-weight: 700;
+}
+
+header .header1 h2{
+    font-size: 30px;
+    font-weight: 600;
+}
+
+header .header1 h4{
+    font-size: 60px;
+    font-weight: 500;
+}
+
+header .header2 h2{
+    font-size: 50px;
+    font-weight: 800;
+}
+
+header .header2 h4{
+    font-size: 40px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+header .header2 h3{
+    font-size: 25px;
+    font-weight: 700;
+    opacity: 0.8;
+    
+}
+
+.allElems .allFeatures{
+    display: flex;
+    overflow: auto;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.elem{
+    background-color: var(--tri1);
+    height: 370px;
+    width: 325px;
+    /* font-size: 30px; */
+    font-weight: 500px;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    transition: all ease 0.2s;
+    cursor: pointer;
+    box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+.elem img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.elem h2{
+    position: absolute;
+    bottom: 4%;
+    right: 5%;
+    font-size: 32px;
+    font-weight: 500;
+}
+
+.elem:active {
+    scale: 0.97;
+}
+
+.fullElem{
+    height: 100%;
+    width: 100%;
+    background-color: var(--sec);
+    padding: 40px;
+    /* font-size: 60px; */
+    display: none;
+    position: absolute;
+}
+
+.back{
+    position: absolute;
+    right: 5%;
+    background-color: var(--red);
+    border-radius: 10px;
+    padding: 10px 15px;
+    border: none;
+    font-size: 20px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.back:active{
+    scale: 0.7;
+}
+
+.todo-list-fullpage{
+    /* display: block; */
+    height: 115%;
+}
+
+.todo-list-fullpage h2{
+    font-size: 50px;
+}
+
+.todo-list-fullpage .todo-container{
+    height: 80%;
+    width: 100%;
+    margin-top: 40px;
+    /* background-color: var(--tri2); */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.todo-list-fullpage .todo-container .addTask{
+    width: 35%;
+    height: 100%;
+    background-color: var(--tri2);
+    border-radius: 20px;
+}
+
+.todo-list-fullpage .todo-container .addTask form{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 30px;
+}
+
+.todo-container .addTask input#task-input{
+    width: 100%;
+    padding: 15px 25px;
+    font-size: 25px;
+    background-color: var(--pri);
+    color: var(--sec);
+    border-radius: 8px;
+    border: none;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.todo-container .addTask textarea{
+    width: 100%;
+    /* height: 150%; */
+    padding: 15px 25px;
+    font-size: 25px;
+    background-color: var(--pri);
+    color: var(--sec);
+    border-radius: 8px;
+    border: none;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.todo-container .addTask button{
+     width: 100%;
+    height: 420%;
+    padding: 12px 25px;
+    font-size: 25px;
+    font-weight: 900;
+    background-color: var(--tri1);
+    border-radius: 8px;
+    border: none;
+    margin-bottom: 20px;
+    transition: all ease 0.3s;
+}
+
+.todo-container .addTask button:active{
+    scale: 0.95;
+
+}
+
+.todo-list-fullpage .todo-container .allTask{
+    width: 65%;
+    background-color: var(--tri2);
+    height: 100%;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 30px;
+    overflow: auto;
+}
+
+.task{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 20px 30px;
+    background-color: var(--pri);
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+
+.task h5{
+    color: var(--sec);
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.task h5 span{
+    background-color: var(--red);
+    color: var(--pri);
+    font-size: 10px;
+    padding: 4px 6px;
+    border-radius: 50px;
+}
+
+.task h5 span.true{
+    opacity: 1;
+}
+
+.task h5 span.false{
+    opacity: 0;
+}
+
+.task button{
+    background-color: green;
+    color: var(--pri);
+    font-size: 23px;
+    padding: 10px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    border: none;
+}
+
+.task button:active {
+    scale: 0.96;
+}
+
+.mark-imp{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    /* font-size: 20px; */
+    margin-bottom: 10px;
+    margin-left: 5px;
+    gap: 10px;
+    width: 100%;
+    padding: 10px 0;
+}
+
+.mark-imp input{
+    scale: 2;
+}
+
+.mark-imp label{
+    font-size: 25px;
+}
+
+.daily-planner-fullpage {
+    /* display: block; */
+   height: 115%;
+}
+
+.daily-planner-fullpage h2{
+    font-size: 50px;
+}
+
+.daily-planner-fullpage .day-planner {
+    background-color: var(--tri2);
+    height: 85%;
+    width: 100%;
+    margin-top: 40px;
+    border-radius: 10px;
+    padding: 30px;
+    overflow: auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    /* gap: px; */
+}
+
+.daily-planner-fullpage .day-planner .day-planner-time{
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+    position: relative;
+    width: 49%;
+    margin-top: 15px;
+}
+
+.day-planner .day-planner-time p{
+    position: absolute;
+    top: 10%;
+    left: 2%;
+    font-size: 16px;
+    color: var(--tri1);
+}
+
+.day-planner .day-planner-time input{
+    padding: 20px 40px;
+    width: 100%;
+    background-color: var(--sec);
+    border-radius: 5px;
+    border: none;
+    font-size: 28px;
+    padding-top: 34px;
+    color: var(--pri);
+}
+
+.motivational-fullpage{
+    /* display: block; */
+    position: relative;
+}
+
+.motivation-fullPage-container{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.motivational-fullpage .motivation-container{
+    height: 600px;
+    width: 60%;
+    border-radius: 13px;
+    position: relative;
+}
+
+.motivational-fullpage .motivation-container::after{
+    content: "";
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    background-color: var(--tri2);
+    border-radius: 50px;
+    scale: 1.25;
+    z-index: 8;
+    filter: blur(20px);
+}
+
+.motivational-fullpage .motivation-container .motivation-wrapper{
+    z-index: 10;
+    position: absolute;
+    /* height: 100%; */
+    width: 100%;
+    background-color: var(--tri1);
+    border-radius: 30px;
+    padding: 10px;
+}
+
+.motivation-1{
+   margin-top: 15px;
+   display: flex;
+   justify-content: flex-start;
+   margin-left: 10px;
+}
+
+.motivation-1 h2{
+   
+    padding: 18px;
+    background-color: var(--tri2);
+    border-radius: 20px;
+    text-align: right;
+    font-weight: 500;
+    font-size: 40px;
+    width: fit-content;
+
+}
+
+.motivation-2{
+    padding: 18px;
+}
+
+.motivation-2 h2{
+    font-size: 50px;
+    font-weight: 700;
+    color: var(--sec);
+}
+
+.motivation-3{
+   margin-top: 30px;
+   display: flex;
+   justify-content: flex-end;
+   margin-right: 10px;
+}
+
+.motivation-3 h2{
+    padding: 16px;
+    background-color: var(--tri2);
+    border-radius: 20px;
+    text-align: right;
+    font-weight: 500;
+    font-size: 40px;
+    width: fit-content;
+    margin-bottom: 5px;
+}
+
+.motivational-fullpage .motivation-container .motivation-wrapper img{
+    height: 40px;
+    width: 40px;
+    position: absolute;
+    right: 10%;
+    top: 5;
+ 
+}
+
+.pomodoro-timer-fullpage{
+    /* display: block; */
+    position: relative;  
+}
+
+.pomodoro-timer-fullpage h2{
+    font-size: 50px;
+}
+
+.pomodoro-timer-fullpage .pomo-timer{
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.pomo-timer h1{
+    font-size: 160px;
+}
+
+.pomo-timer button{
+    background-color: var(--tri2);
+    padding: 15px 40px;
+    font-size: 30px;
+    border-radius: 10px;
+    margin: 10px;
+    font-weight: 700;
+    border: none;
+    box-shadow: 7px 7px 0px var(--black);
+    transition: all ease 0.1s;
+}
+
+.pomo-timer button:active{
+    box-shadow: 0px 0px 0px var(--black);
+}
+
+.pomodoro-timer-fullpage .session{
+    position: absolute;
+    top: 20%;
+    left: 50%;
+    transform: translate(-50%, 0);
+    background-color: var(--green);
+    font-size: 40px;
+    padding: 15px 30px;
+    border-radius: 10px;
+}
+
+nav{
+    position: fixed;
+    z-index: 99;
+    height: 60px;
+    width: 100%;
+    top: 0;
+    padding:  25px 45px;
+}
+
+.nav-in{
+    display: flex;
+    align-items: center;
+    background-color: var(--tri1);
+    justify-content: space-between;
+    padding: 10px 25px;
+    border-radius: 10px;
+}
+
+.theme{
+    background-color: var(--pri);
+    padding: 8px;
+    border-radius: 50%;
+    transition: all ease 0.2 ease;
+}
+
+.theme i{
+    color: var(--sec);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.theme:active {
+    scale: 0.85;
+}
